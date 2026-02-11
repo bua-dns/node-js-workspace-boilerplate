@@ -1,0 +1,21 @@
+{
+  "name": "my-project",
+  "version": "0.1.0",
+  "description": "A Node.js project",
+  "type": "module",
+  "main": "src/cli/run.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/cli/run.js",
+    "ws:tree": "node scripts/utils/ws-tree.js",
+    "ws:tree:git": "node scripts/utils/ws-tree.js --gitignore"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.4"
+  }
+}
